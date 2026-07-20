@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: classpath:/config
+
+
+server:
+  port: 8888
+          # Or use an absolute path:
+          # search-locations: file:///C:/my-configs
+          # search-locations: file://${user.home}/config-files
